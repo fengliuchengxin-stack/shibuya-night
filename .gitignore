@@ -1,0 +1,9 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+# 二进制素材不存仓库：大屏图由 tools/generate_screens.py 生成，
+# 已内嵌进 docs/index.html；本地重新构建前先运行生成脚本。
+assets/screens/*.jpg
+docs/night.jpg
+assets/audio/*.wav
